@@ -28,3 +28,5 @@ Yes, It can be represented in a pie chart.
 `plt.axis('equal')`
 
 `plt.show()`
+
+![Pie Chart](https://i.imgur.com/quJPSnq.png)
