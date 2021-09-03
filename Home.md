@@ -10,15 +10,21 @@ The high frequency words are the most occurring words that appears in any articl
 Question 3
 
 Yes, It can be represented in a pie chart.
+
 `import matplotlib.pyplot as plt`
 
 `import numpy`
 
-#converting values into absolute values for plotting
+`#converting values into absolute values for plotting`
+
 `def absolute_value(val):`
     `a  = numpy.round(val/100.*all_fdist.sum(), 0)`
     `return a`
+
 `plt.pie(all_fdist.values,labels=all_fdist.index,autopct=absolute_value)`
+
 `plt.title('Top 10 common words')`
+
 `plt.axis('equal')`
+
 `plt.show()`
